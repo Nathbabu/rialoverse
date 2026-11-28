@@ -1,9 +1,90 @@
 [
   {
-    "date": "November 20, 2026",
+    "date": "November 27, 2026",
     "attestedBy": "@! Rollins👑 in #quiz",
     "participants": "",
     "isLatest": true,
+    "champions": [
+      {
+        "rank": 1,
+        "medal": "🥇",
+        "name": "@ecamli",
+        "tag": "Rank 1",
+        "isTop": true
+      },
+      {
+        "rank": 2,
+        "medal": "🥈",
+        "name": "@Zk",
+        "tag": "Rank 2",
+        "isTop": true
+      },
+      {
+        "rank": 3,
+        "medal": "🥉",
+        "name": "@Lueguo",
+        "tag": "Rank 3",
+        "isTop": true
+      },
+      {
+        "rank": 4,
+        "medal": "🏅",
+        "name": "@atik.eth",
+        "tag": "Rank 4",
+        "isTop": false
+      },
+      {
+        "rank": 5,
+        "medal": "🏅",
+        "name": "@Nahian | Rialo",
+        "tag": "Rank 5",
+        "isTop": false
+      },
+      {
+        "rank": 6,
+        "medal": "🏅",
+        "name": "@Tahsin | Rialo",
+        "tag": "Rank 6",
+        "isTop": false
+      },
+      {
+        "rank": 7,
+        "medal": "🏅",
+        "name": "@Li TEiNo",
+        "tag": "Rank 7",
+        "isTop": false
+      },
+      {
+        "rank": 8,
+        "medal": "🏅",
+        "name": "@vita5000 | 리알로와 사는 비타",
+        "tag": "Rank 8",
+        "isTop": false
+      },
+      {
+        "rank": 9,
+        "medal": "🏅",
+        "name": "@RojVai",
+        "tag": "Rank 9",
+        "isTop": false
+      },
+      {
+        "rank": 10,
+        "medal": "🏅",
+        "name": "@lite",
+        "tag": "Rank 10",
+        "isTop": false
+      }
+    ],
+    "source": "verse-agent",
+    "sourceMessageId": "1575913725263614035",
+    "syncedAt": "2026-11-28T01:27:33.788Z"
+  },
+  {
+    "date": "November 20, 2026",
+    "attestedBy": "@! Rollins👑 in #quiz",
+    "participants": "",
+    "isLatest": false,
     "champions": [
       {
         "rank": 1,
